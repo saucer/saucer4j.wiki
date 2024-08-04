@@ -1,4 +1,4 @@
-- [Backends](https://github.com/saucer/saucer4j/wiki/Backend-Dependencies)
+- [Backend Dependencies](https://github.com/saucer/saucer4j/wiki/Backend-Dependencies)
   - [Qt5 Dependencies](https://github.com/saucer/saucer4j/wiki/Qt5-Dependencies)
   - [Qt6 Dependencies](https://github.com/saucer/saucer4j/wiki/Qt6-Dependencies)
   - [WebView2 Dependencies](https://github.com/saucer/saucer4j/wiki/WebView2-Dependencies)
