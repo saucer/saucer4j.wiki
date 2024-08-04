@@ -23,7 +23,7 @@
             x86_64
         </td>
         <td align="left">
-            <a href="#">Required Dependencies</a>
+            <a href="https://github.com/saucer/saucer4j/wiki/Backends---WebView2-Dependencies">Required Dependencies</a>
         </td>
     </tr>
     <tr>
