@@ -1,7 +1,4 @@
 - Using saucer4j
   - [Repository](https://github.com/saucer/saucer4j/wiki/Repository)
   - [Choosing a backend for your app](https://github.com/saucer/saucer4j/wiki/Choosing-a-backend-for-your-app)
-- [Backend Dependencies](https://github.com/saucer/saucer4j/wiki/Backend-Dependencies)
-  - [Qt5 Dependencies](https://github.com/saucer/saucer4j/wiki/Qt5-Dependencies)
-  - [Qt6 Dependencies](https://github.com/saucer/saucer4j/wiki/Qt6-Dependencies)
-  - [WebView2 Dependencies](https://github.com/saucer/saucer4j/wiki/WebView2-Dependencies)
+- [Backend Dependencies](https://saucer.github.io/docs/getting-started/dependencies)
