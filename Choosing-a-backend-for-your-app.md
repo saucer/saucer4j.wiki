@@ -36,22 +36,6 @@ a single dependency.
   ```
 </details>
 
-<details>
-  <summary>SBT</summary>
-
-  ```
-  libraryDependencies += "com.github.saucer.saucer4j" % "_BACKEND" % "_VERSION"
-  ```
-</details>
-
-<details>
-  <summary>Leiningen</summary>
-
-  ```
-  :dependencies [[com.github.saucer.saucer4j/_BACKEND "_VERSION"]]
-  ```
-</details>
-
 ### You will also need to include the `api` dependency in your project.
 All of saucer4j is licensed under MIT, so you can shade the dependencies in your own Jar :^)
 
