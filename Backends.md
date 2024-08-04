@@ -2,13 +2,13 @@
 <table width=300>
     <tr>
         <td align="center">
-            <b>Saucer Backend</b>
+            <b>Backend</b>
         </td>
         <td align="center">
             <b>System</b>
         </td>
         <td align="left">
-            <b>CPU Arch</b>
+            <b>CPU Architecture</b>
         </td>
         <td></td>
     </tr>
