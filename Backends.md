@@ -23,7 +23,7 @@
             x86_64
         </td>
         <td align="left">
-            <a href="#">Dependencies</a>
+            <a href="#">Required Dependencies</a>
         </td>
     </tr>
     <tr>
@@ -38,7 +38,7 @@
             aarch64, mips64el, x86_64
         </td>
         <td align="left">
-            <a href="#">Dependencies</a>
+            <a href="#">Required Dependencies</a>
         </td>
     </tr>
     <tr>
@@ -53,7 +53,7 @@
             aarch64, x86_64
         </td>
         <td align="left">
-            <a href="#">Dependencies</a>
+            <a href="#">Required Dependencies</a>
         </td>
     </tr>
 </table>
