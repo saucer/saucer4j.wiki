@@ -52,6 +52,9 @@ a single dependency.
   ```
 </details>
 
+### You will also need to include the `api` dependency in your project.
+All of saucer4j is licensed under MIT, so you can shade the dependencies in your own Jar :^)
+
 ## Note about using Qt in your project
 Qt provides two [licenses](https://www.qt.io/qt-licensing):
 - A community license, which may require your project to be licensed under GPL.
