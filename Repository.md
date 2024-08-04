@@ -24,19 +24,3 @@ allprojects {
 }
   ```
 </details>
-
-<details>
-  <summary>SBT</summary>
-  
-  ```
-resolvers += "jitpack" at "https://jitpack.io"
-  ```
-</details>
-
-<details>
-  <summary>Leiningen</summary>
-  
-  ```
-:repositories [["jitpack" "https://jitpack.io"]]
-  ```
-</details>
