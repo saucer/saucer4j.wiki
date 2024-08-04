@@ -8,11 +8,13 @@ Saucer provides several backends for different operating systems:
 With saucer4j, you need to bundle the backends you want with your app. The library will automatically select the correct
 backend at runtime.
 
-Replace `_VERSION` with the latest version or commit in this repo and make sure to add the
-[Repository](https://github.com/saucer/saucer4j/wiki/Repository) to your build system.
+Replace `_VERSION` with the latest release or commit in this repo.
 
 Replace `_BACKEND` with one of the above backends. You can also use the `_all` meta package to include every backend as
 a single dependency.
+
+Make sure you add the
+[Repository](https://github.com/saucer/saucer4j/wiki/Repository) to your build system.
 
 <details>
   <summary>Maven</summary>
