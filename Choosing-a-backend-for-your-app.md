@@ -49,7 +49,7 @@ libraryDependencies += "co.casterlabs.saucer4j" % "_BACKEND" % "_VERSION"
   ```
 </details>
 
-## Note about Qt's licensing.
+## Note about using Qt in your project
 Qt provides two [licenses](https://www.qt.io/qt-licensing):
 - A community license, which may require your project to be licensed under GPL.
 - A paid license, which does not require your project to be licensed under GPL.
