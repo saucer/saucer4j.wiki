@@ -57,3 +57,5 @@
         </td>
     </tr>
 </table>
+
+**Note for developers:** You can override this help page URL at runtime by changing the `saucer.java.help.dependencies` system property.
