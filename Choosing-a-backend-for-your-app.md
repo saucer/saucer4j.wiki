@@ -15,41 +15,41 @@ Replace `_BACKEND` with one of the above backends. You can also use the `_all` m
 a single dependency.
 
 <details>
-    <summary>Maven</summary>
+  <summary>Maven</summary>
 
-    ```xml
-    <dependency>
-        <groupId>com.github.saucer.saucer4j</groupId>
-        <artifactId>_BACKEND</artifactId>
-        <version>_VERSION</version>
-    </dependency>
-    ```
+  ```xml
+  <dependency>
+      <groupId>com.github.saucer.saucer4j</groupId>
+      <artifactId>_BACKEND</artifactId>
+      <version>_VERSION</version>
+  </dependency>
+  ```
 </details>
 
 <details>
-    <summary>Gradle</summary>
+  <summary>Gradle</summary>
 
-    ```gradle
-    dependencies {
+  ```gradle
+  dependencies {
     implementation 'com.github.saucer:saucer4j._BACKEND:_VERSION'
-    }
-    ```
+  }
+  ```
 </details>
 
 <details>
-    <summary>SBT</summary>
+  <summary>SBT</summary>
 
-    ```
-    libraryDependencies += "com.github.saucer.saucer4j" % "_BACKEND" % "_VERSION"
-    ```
+  ```
+  libraryDependencies += "com.github.saucer.saucer4j" % "_BACKEND" % "_VERSION"
+  ```
 </details>
 
 <details>
-    <summary>Leiningen</summary>
+  <summary>Leiningen</summary>
 
-    ```
-    :dependencies [[com.github.saucer.saucer4j/_BACKEND "_VERSION"]]
-    ```
+  ```
+  :dependencies [[com.github.saucer.saucer4j/_BACKEND "_VERSION"]]
+  ```
 </details>
 
 ## Note about using Qt in your project
