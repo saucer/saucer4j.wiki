@@ -23,7 +23,7 @@
             x86_64
         </td>
         <td align="left">
-            <a href="https://github.com/saucer/saucer4j/wiki/Backends---WebView2-Dependencies">Required Dependencies</a>
+            <a href="https://github.com/saucer/saucer4j/wiki/WebView2-Dependencies">Required Dependencies</a>
         </td>
     </tr>
     <tr>
@@ -38,7 +38,7 @@
             aarch64, mips64el, x86_64
         </td>
         <td align="left">
-            <a href="https://github.com/saucer/saucer4j/wiki/Backends---Qt5-Dependencies">Required Dependencies</a>
+            <a href="https://github.com/saucer/saucer4j/wiki/Qt5-Dependencies">Required Dependencies</a>
         </td>
     </tr>
     <tr>
@@ -53,7 +53,7 @@
             aarch64, x86_64
         </td>
         <td align="left">
-            <a href="https://github.com/saucer/saucer4j/wiki/Backends---Qt6-Dependencies">Required Dependencies</a>
+            <a href="https://github.com/saucer/saucer4j/wiki/Qt6-Dependencies">Required Dependencies</a>
         </td>
     </tr>
 </table>
