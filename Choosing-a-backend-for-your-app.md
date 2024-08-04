@@ -1,9 +1,9 @@
 Saucer provides several backends for different operating systems:
 - Windows
-- WebView2 (as `webview2`)
+  - WebView2 (as `webview2`)
 - GNU/Linux
-- Qt5 (as `qt5`)
-- Qt6 (as `qt6`)
+  - Qt5 (as `qt5`)
+  - Qt6 (as `qt6`)
 
 With saucer4j, you need to bundle the backends you want with your app. The library will automatically select the correct
 backend at runtime.
