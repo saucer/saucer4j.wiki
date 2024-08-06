@@ -1,9 +1,9 @@
 Saucer provides several backends for different operating systems:
 - Windows
-  - WebView2 (as `webview2`)
+  - WebView2 (as `webview2`). Supports `x86_64`.
 - GNU/Linux
-  - Qt5 (as `qt5`)
-  - Qt6 (as `qt6`)
+  - Qt 5 & 6 (as `qt`). Supports `x86_64`.
+  - EXPERIMENTAL Qt 5 & 6 (as `qt_experimental`). Supports `aarch64` & `mips64el`, but with some bugs and odd behaviors.
 
 With saucer4j, you need to bundle the backends you want with your app. The library will automatically select the correct
 backend at runtime.
@@ -48,3 +48,5 @@ Qt provides two [licenses](https://www.qt.io/qt-licensing):
 
 We are currently working on a WebkitGTK backend which does not require a paid license or your project to be GPL
 licensed.
+
+We are also working on a Webkit backend for macOS support.
