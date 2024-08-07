@@ -39,7 +39,7 @@ Make sure you add the
 </details>
 
 ### You will also need to include the `api` dependency in your project.
-All of saucer4j is licensed under MIT, so you can shade the dependencies in your own Jar :^)
+All of saucer4j is licensed under MIT, so you can shade the dependencies into your own uber-Jar :^)
 
 ## Note about using Qt in your project
 Qt provides two [licenses](https://www.qt.io/qt-licensing):
