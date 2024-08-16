@@ -2,6 +2,7 @@ Saucer provides several backends for different operating systems:
 - Windows
   - WebView2 (as `webview2`). Supports `x86_64`.
 - GNU/Linux
+  - GTK (as `gtk`). Supports `x86_64`, `aarch64`, `arm`, `ppc64le`.
   - Qt 5 & 6 (as `qt`). Supports `x86_64`.
   - EXPERIMENTAL Qt 5 & 6 (as `qt_experimental`). Supports `aarch64` & `mips64el`, but with some bugs and odd behaviors.
 
