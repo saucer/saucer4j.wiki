@@ -46,8 +46,3 @@ All of saucer4j is licensed under MIT, so you can shade the dependencies into yo
 Qt provides two [licenses](https://www.qt.io/qt-licensing):
 - A community license, which may require your project to be licensed under GPL.
 - A paid license, which does not require your project to be licensed under GPL.
-
-We are currently working on a WebkitGTK backend which does not require a paid license or your project to be GPL
-licensed.
-
-We are also working on a Webkit backend for macOS support.
